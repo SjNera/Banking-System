@@ -1,0 +1,14 @@
+/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/Applications/CLion.app/Contents/bin/ninja/mac/aarch64/ninja -G Ninja -S "/Users/stephen/Documents/Final-Project/Banking system" -B "/Users/stephen/Documents/Final-Project/Banking system/cmake-build-debug"
+CMake Error: Could not find cmake module file: CMakeDeterminesystemCompiler.cmake
+CMake Error: Could not find cmake module file: /Users/stephen/Documents/Final-Project/Banking system/cmake-build-debug/CMakeFiles/4.0.2/CMakesystemCompiler.cmake
+CMake Error at CMakeLists.txt:2 (project):
+  No CMAKE_system_COMPILER could be found.
+
+  Tell CMake where to find the compiler by setting the CMake cache entry
+  CMAKE_system_COMPILER to the full path to the compiler, or to the compiler
+  name if it is in the PATH.
+
+
+CMake Error: Could not find cmake module file: CMakesystemInformation.cmake
+CMake Error: CMAKE_system_COMPILER not set, after EnableLanguage
+-- Configuring incomplete, errors occurred!
